@@ -1,0 +1,51 @@
+# Logs
+*.log
+*.log.*
+logs/
+
+# Build outputs
+target/
+dist/
+dist-ssr/
+music-booking-system/target/
+piano-room-vue3/dist/
+
+# Dependencies and local caches
+node_modules/
+piano-room-vue3/node_modules/
+music-booking-system/.m2-local/
+
+# Runtime and local environment
+.env
+.env.*
+!.env.example
+*.local
+*.pid
+
+# IDE / editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Nginx runtime files
+nginx-1.28.0/logs/
+nginx-1.28.0/html/
+nginx-1.28.0/temp/
+nginx-1.28.0/nginx.exe
+
+# Local scripts and backups
+db/backups/
+.commit-msg
+music-booking-system/codex-maven-settings.xml
+test-api.ps1
+demo-gallery/
+tools/

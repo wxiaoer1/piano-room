@@ -1,0 +1,13 @@
+.git
+.idea
+.vscode
+**/node_modules
+**/dist
+**/target
+**/*.log
+**/*.log.*
+**/.DS_Store
+demo-gallery
+nginx-1.28.0/logs
+nginx-1.28.0/html
+nginx-1.28.0/temp

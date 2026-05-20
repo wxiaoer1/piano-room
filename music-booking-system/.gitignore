@@ -1,0 +1,29 @@
+# Local-only configuration files
+src/main/resources/application-local.yml
+src/main/resources/application-local.properties
+src/main/resources/application-dev-local.yml
+src/main/resources/application-prod-local.yml
+
+# Build outputs
+/target/
+*.class
+
+# IDE and OS files
+/.idea/
+/.vscode/
+/*.iml
+/.classpath
+/.project
+/.settings/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+.commit-msg
+test-api.ps1
+deployment-record.md
+
+# Local Maven cache/settings
+/.m2-local/
+/codex-maven-settings.xml
